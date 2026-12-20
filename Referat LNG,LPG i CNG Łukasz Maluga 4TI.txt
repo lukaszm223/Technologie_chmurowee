@@ -1,0 +1,21 @@
+Łukasz Maluga 4TI
+
+	Paliwa gazowe są wykorzystywane między innymi w transporcie, ogrzewaniu budynków i przemyśle. Do najpopularniejszych należą CNG, LNG i LPG. Chociaż mają podobne zastosowania, różnią się składem, właściwościami i sposobem przechowywania. CNG i LNG powstają z gazu ziemnego, natomiast LPG składa się głównie z propanu i butanu.
+	CNG (Compressed Natural Gas) to sprężony gaz ziemny, którego głównym składnikiem jest metan (CH₄). Jego wartość opałowa wynosi około 50 MJ/kg. Przechowuje się go w specjalnych zbiornikach pod wysokim ciśnieniem, zazwyczaj około 200–250 barów.
+CNG wykorzystuje się głównie w autobusach miejskich, samochodach dostawczych i pojazdach komunalnych. Jego zaletą jest stosunkowo niska emisja CO₂ podczas spalania oraz mniejsza emisja cząstek stałych. Wadą są wysokie koszty budowy stacji tankowania i konieczność stosowania wytrzymałych zbiorników.
+	LNG (Liquefied Natural Gas) to skroplony gaz ziemny, którego głównym składnikiem jest metan. Powstaje przez schłodzenie gazu do temperatury około −162°C. W ten sposób jego objętość zmniejsza się około 600 razy. Przechowuje się go w specjalnych, dobrze izolowanych zbiornikach. Jego wartość opałowa wynosi około 49–50 MJ/kg.
+LNG wykorzystuje się w transporcie morskim, ciężarówkach dalekobieżnych oraz przemyśle. Jego największą zaletą jest możliwość transportowania dużych ilości gazu na dalekie odległości. Wadą są wysokie koszty produkcji i przechowywania, ponieważ wymaga utrzymywania bardzo niskiej temperatury.
+	LPG (Liquefied Petroleum Gas) to skroplony gaz ropopochodny, składający się głównie z propanu (C₃H₈) i butanu (C₄H₁₀). Powstaje podczas rafinacji ropy naftowej i przetwarzania gazu ziemnego. Jego wartość opałowa wynosi około 44–46 MJ/kg.
+Przechowuje się go w postaci ciekłej, pod ciśnieniem. Jest powszechnie używany jako paliwo samochodowe, ale także do ogrzewania i gotowania. Jego zaletami są łatwość transportu, dostępność stacji tankowania i stosunkowo niskie koszty użytkowania. Wadą jest większa emisja CO₂ na jednostkę energii niż w przypadku gazu ziemnego.
+	Największa różnica między tymi paliwami dotyczy ich składu i sposobu przechowywania. CNG jest sprężonym gazem, LNG gazem schłodzonym do bardzo niskiej temperatury i zamienionym w ciecz, a LPG mieszaniną propanu i butanu przechowywaną pod ciśnieniem.
+Różnią się również wartością opałową. CNG osiąga około 50 MJ/kg, LNG około 49–50 MJ/kg, a LPG około 44–46 MJ/kg. Gaz ziemny dostarcza więc nieco więcej energii z jednego kilograma paliwa.
+Pod względem emisji CO₂ gaz ziemny wypada korzystniej niż LPG. Według danych IPCC jego spalanie powoduje emisję około 56,1 kg CO₂/GJ, podczas gdy dla LPG wartość ta wynosi około 63,1 kg CO₂/GJ. Trzeba jednak pamiętać, że wszystkie te paliwa są kopalne i mają wpływ na środowisko.
+CNG, LNG i LPG mają różne właściwości i zastosowania. CNG jest wykorzystywane głównie w autobusach i pojazdach komunalnych, LNG w transporcie ciężkim i morskim, a LPG przede wszystkim w samochodach osobowych i ogrzewaniu budynków.
+Nie można jednoznacznie wskazać najlepszego paliwa, ponieważ każde ma swoje zalety i wady. Wybór zależy od sposobu wykorzystania, kosztów oraz dostępnej infrastruktury. Warto też pamiętać, że wszystkie trzy paliwa należą do paliw kopalnych.
+
+ŹRÓDŁA:
+
+https://afdc.energy.gov/fuels/natural-gas-basics
+https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php
+https://iea-amf.org/content/fuel_information/lpg/fuel_properties/
+https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_2_Ch2_Stationary_Combustion.pdf
